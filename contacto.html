@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Agronova</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-contenido">
+            <h1 class="logo-branding">Agronova <span class="badge-tres"></span></h1>
+            <p>Nuestra Ubicación y Canales de Atención</p>
+        </div>
+        <nav class="nav-principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li class="has-dropdown">
+                    <a href="#">Productos ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="cerdos.html">Cerdos</a></li>
+                        <li><a href="ganado.html">Ganado</a></li>
+                        <li><a href="perros.html">Perros</a></li>
+                        <li><a href="gatos.html">Gatos</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 class="seccion-principal-titulo">CONTÁCTANOS</h2>
+        
+        <div class="contacto-layout">
+
+            <div class="contacto-col-izquierda">
+                <p class="form-introduccion">
+                    Nuestro compromiso es ofrecer la mejor calidad en productos y servicios. Para preguntas o comentarios por favor enviar sus datos y uno de nuestros asesores le contactará. Los campos marcados con <span class="requerido">*</span> son requeridos.
+                </p>
+                
+                <form class="formulario-contacto" action="#" method="POST">
+                    <div class="form-grupo">
+                        <label for="nombre"><span class="requerido">*</span>NOMBRE COMPLETO</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    
+                    <div class="form-fila-doble">
+                        <div class="form-grupo">
+                            <label for="telefono"><span class="requerido">*</span>TELÉFONO</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+                        <div class="form-grupo">
+                            <label for="pais"><span class="requerido">*</span>PAÍS</label>
+                            <select id="pais" name="pais" required>
+                                <option value="" disabled selected>Seleccione un país</option>
+                                <option value="HN">Honduras</option>
+                                <option value="GT">Guatemala</option>
+                                <option value="SV">El Salvador</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-grupo">
+                        <label for="email"><span class="requerido">*</span>EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-grupo">
+                        <label for="mensaje"><span class="requerido">*</span>MENSAJE</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-enviar-form">ENVIAR ></button>
+                </form>
+            </div>
+   
+            <div class="contacto-col-derecha">
+
+                <div class="local-imagen-contacto">
+                    <img src="images/Local.jpeg" alt="Nuestro Local - Agronova 3 en 1">
+                </div>
+                
+                <div class="contacto-textos-info">
+                    <p><strong>Contamos con una AMPLIA LÍNEA DE PRODUCTOS</strong> entre los que se encuentran portafolios desarrollados para las categorías de: Abonos, Nutrición Animal (cerdos, ganado lechero, engorde, aves de postura, aves de engorde) y Control de Plagas.</p>
+                    
+                    <p>Todos los alimentos y concentrados comercializados bajo nuestro sello son sinónimo de solidez, tecnología de punta, asesoría técnica profesional y un elevado nivel de servicio para su finca o negocio.</p>
+                    
+                    <div class="bloque-datos-directos">
+                        <h4>Información de Contacto</h4>
+                        
+                        <p class="dato-linea">
+                            📧 <strong>Correo:</strong> contacto@agronova3en1.com
+                        </p>
+                        <p class="dato-linea">
+                            📞 <strong>Teléfono / PBX:</strong> +(504) 9876-5432
+                        </p>
+                        <p class="dato-linea">
+                            📍 <strong>Dirección Planta:</strong> Calle Internacional, salida hacia El Portillo, Sinuapa, Ocotepeque, Honduras.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+        </div> 
+
+        <div class="local-mapa-completo">
+            <h3 class="mapa-titulo-inferior">Ubíquenos en el Mapa</h3>
+            <div class="mapa-contenedor-borde">
+                <iframe 
+                    src="https://maps.google.com/maps?q=14.441610,-89.182051&z=18&output=embed" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html> 
